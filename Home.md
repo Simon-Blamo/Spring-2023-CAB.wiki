@@ -14,20 +14,23 @@
 
 ## Outline of Files
 
-The main branch has 7 main files
+The main branch has 4 main files
 <pre>
 src
+This is a folder containing setup info
 </pre>
 
 <pre>
 drop.sh
+This is a script that drops the database
 </pre>
 
 <pre>
 setup.sh
+This is a script that sets up the database
 </pre>
 
 <pre>
 README.md
+this is a standard README file containing setup info
 </pre>
-are the main files of concern
