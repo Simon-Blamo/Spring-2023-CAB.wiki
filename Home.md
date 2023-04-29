@@ -1,5 +1,6 @@
-Welcome to the cab-project-2 wiki!
+# Welcome to the cab-project-2 wiki!
 
+## Our process
 Phase I
 
 
