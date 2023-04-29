@@ -49,6 +49,6 @@ This folder contains necessary flask files such as 'app.py' and 'config.py' whic
 to run the GUI and they are also accompanied by necessary HTML documents and initializers
 </pre>
 
-##What is our database and why?
+## What is our database and why?
 
 Our solar panel database is designed to help users make informed decisions about installing solar panels in their homes or businesses. To support this goal, we have developed a PostgreSQL database that tracks customer information, program details, and solar panel ownership and power generation. This database allows us to provide users with valuable insights into the costs and benefits of installing solar panels, including estimates of power generation, potential savings on energy bills, and information on available incentives and tax credits. By using the database, users can make data-driven decisions about whether solar panels are right for them and choose the best options for their needs. Overall, the database is an essential tool that helps us empower users to make informed choices about solar panel installations and contribute to a more sustainable future.
