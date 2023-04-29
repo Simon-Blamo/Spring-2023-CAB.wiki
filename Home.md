@@ -15,8 +15,8 @@
 ## Outline of Files
 
 The main branch has 7 main files
-'src'
-'drop.sh'
-'setup.sh'
-'README.md'
+`src`
+`drop.sh`
+`setup.sh`
+`README.md`
 are the main files of concern
