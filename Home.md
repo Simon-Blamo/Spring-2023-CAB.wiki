@@ -32,7 +32,7 @@ This is a script that sets up the database
 
 <pre>
 README.md
-This is a standard README file containing setup information. This file is the best place to look for setup information and instructions
+This file is the best place to look for setup information and instructions
 </pre>
 
 The `src` folder contains the `SQL` and `web_app` folders
