@@ -47,7 +47,7 @@ the insertables
 web_app
 This folder contains necessary flask files such as 'app.py' and 'config.py' which are needed 
 to run the GUI and they are also accompanied by necessary HTML documents and initializers
-
+</pre>
 
 ##What is our database and why?
 
