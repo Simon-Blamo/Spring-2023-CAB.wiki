@@ -34,3 +34,13 @@ This is a script that sets up the database
 README.md
 this is a standard README file containing setup info
 </pre>
+
+The `src` folder contains the `SQL` and `web_app` folders
+<pre>
+SQL
+This folder contains all of the related data for the database. It has a zipped folder called 'EXTRACT_ME' which will contain the setup scripts and all of the insertables
+</pre>
+
+<pre>
+web_app
+This folder contains necessary flask files such as 'app.py' and 'config.py' which are needed to run the GUI and they are also accompanied by necessary HTML documents and initializers
