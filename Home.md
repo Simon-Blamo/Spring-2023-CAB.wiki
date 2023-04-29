@@ -9,3 +9,14 @@
 [Phase III](https://github.com/TCNJ-degoodj/cab-project-2/blob/main/PHASEIII.pdf)
 
 [Phase IV](https://github.com/TCNJ-degoodj/cab-project-2/blob/main/PHASEIV.pdf)
+
+
+
+## Outline of Files
+
+The main branch has 7 main files
+'src'
+'drop.sh'
+'setup.sh'
+'README.md'
+are the main files of concern
