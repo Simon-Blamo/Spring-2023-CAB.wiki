@@ -16,9 +16,18 @@
 
 The main branch has 7 main files
 <pre>
-`src`
-`drop.sh`
-`setup.sh`
-`README.md`
+src
+</pre>
+
+<pre>
+drop.sh
+</pre>
+
+<pre>
+setup.sh
+</pre>
+
+<pre>
+README.md
 </pre>
 are the main files of concern
