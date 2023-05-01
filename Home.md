@@ -22,13 +22,23 @@ This is a folder containing setup info
 </pre>
 
 <pre>
-drop.sh
-This is a script that drops the database 
+setup.sh
+This is a script that sets up the database
 </pre>
 
 <pre>
-setup.sh
-This is a script that sets up the database
+install_flask.sh
+This is a script that installs flask (if necessary).
+</pre>
+
+<pre>
+webapp.sh
+This is a script that runs the web app when used.
+</pre>
+
+<pre>
+drop.sh
+This is a script that drops the database 
 </pre>
 
 <pre>
