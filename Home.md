@@ -3,13 +3,13 @@
 ## Our process
 Note: The final product may differ from the phase proposals
 
-[Phase I](https://github.com/TCNJ-degoodj/cab-project-2/blob/main/Phase%20I.mp4)
+[Phase I](https://github.com/TCNJ-degoodj/cab-project-2/blob/6972710af12535fb0be6346ae575a8adb9f4cece/docs/Phase%20I.mp4)
 
-[Phase II](https://github.com/TCNJ-degoodj/cab-project-2/blob/main/Phase_II_Proposal.pdf)
+[Phase II](https://github.com/TCNJ-degoodj/cab-project-2/blob/6972710af12535fb0be6346ae575a8adb9f4cece/docs/Phase_II_Proposal.pdf)
 
-[Phase III](https://github.com/TCNJ-degoodj/cab-project-2/blob/main/PHASEIII.pdf)
+[Phase III](https://github.com/TCNJ-degoodj/cab-project-2/blob/6972710af12535fb0be6346ae575a8adb9f4cece/docs/PHASEIII.pdf)
 
-[Phase IV](https://github.com/TCNJ-degoodj/cab-project-2/blob/main/PHASEIV.pdf)
+[Phase IV](https://github.com/TCNJ-degoodj/cab-project-2/blob/6972710af12535fb0be6346ae575a8adb9f4cece/docs/PHASEIV.pdf)
 
 
 
