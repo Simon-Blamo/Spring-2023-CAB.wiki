@@ -15,7 +15,7 @@ Note: The final product may differ from the phase proposals
 
 ## Outline of Files
 
-The main branch has 4 main files
+The main branch has 6 main files
 <pre>
 src
 This is a folder containing setup info
